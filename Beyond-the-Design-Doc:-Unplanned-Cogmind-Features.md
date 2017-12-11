@@ -18,23 +18,23 @@ Systems
 Larger systems that hook into multiple aspects of the game are my favorite thing to add, where possible, since they allow strategic options to grow exponentially, forming the backbone of what players generally consider to be “depth” when it comes to gameplay.
 
 Post-release Alpha development started out with a number of unplanned systems, features that made a lot of sense to add before expanding the breadth of the world (the layout of which was otherwise fairly linear when Cogmind was first released). Naturally the design behind new maps would be better off if they could take into account all the same systems at inception, rather than having to retroactively adjust all those maps later!
-Traps
+### Traps
 
 Traps are common enough in roguelikes, but honestly I’d never really considered them. Even the 7DRL design doc made no mention. The spark was a random comment on r/gamedev‘s Screenshot Saturday, one that apparently happened to come at just the right time. (Score another point for sharing info about your game with as many people as possible, as early as possible, and engaging them in conversation!)
-cogmind_explosive_trap_step
 
 ![](http://www.gridsagegames.com/blog/gsg-content/uploads/2015/08/cogmind_explosive_trap_step.gif)
+
 Intentionally triggering an explosive trap to damage nearby bots (since they’re much weaker than Cogmind!).
 
 Inclusion of traps in roguelikes is often controversial these days, though it’s easy to see where the faults lie and within Cogmind’s design it wasn’t too hard to circumvent those issues. The main reason it suddenly felt right to add traps at the time was that one of the more common requests from early Alpha players was that they wanted more environmental interactions. I didn’t want to go as far as full area-based environmental features like water, lava, smoke and whatnot because Cogmind’s design focus is on robots, plus such features would need to be built in from the ground up as a central consideration of many mechanics, the AI, overall map design, and more. (You either go all the way with it or don’t include it at all, otherwise it’ll feel out of place.)
 
 But traps were a relatively simple way to provide more environmental interactions in the form of isolated objects. I’ve written a lot more about the subject here, and after that traps even became extractable so they could be carried around and relocated.
-cogmind_using_gamma_bomb_trap
+
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2017/07/cogmind_using_gamma_bomb_trap.gif)
 
 Luring a Sentry outside a garrison after placing EMPs.
 
- 
-cogmind_trap_art
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2017/07/cogmind_trap_art.png)
 
 Art for some of the trap items.
 
@@ -44,35 +44,37 @@ Garrisons
 The earliest versions of Cogmind had no garrisons or Garrison Access points. This presented a couple design problems, most importantly that it was a lot easier to find exits by simply searching in the direction from which newly dispatched pursuers were approaching. It also meant that since you might be quite far from any exits, enemy responses to your activity could seem fairly sluggish.
 
 Adding Garrison Access, or a new type of “special entrance” for combat bots, both increased enemy response times and made escaping less trivial. The system also links into many other aspects of the world, such as affecting localized difficulty by dispatching reinforcements to fights in their vicinity (dangerous!) and offering a new avenue for hacking interactions (the access point itself). Because it wouldn’t do to have these robots coming from some unreachable place, it’s possible to enter the garrison itself, adding yet another type of “map between maps.” Opting to enter could be for the good combat loot, to take out relays and improve robot hacking potential, weaken enemy resistance capabilities in nearby maps, possibly tunnel to another map, or maybe just a last ditch effort to escape other problems?
-cogmind_unlocking_garrison_access
+
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2015/10/cogmind_unlocking_garrison_access.gif)
 
 Unlocking a Garrison Access point.
 
- 
-cogmind_garrison_layout_labeled
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2015/10/cogmind_garrison_layout_labeled.png)
 
 Sample garrison interior layout (labeled).
 
 More detailed info about Garrisons was written back when they were first introduced.
-Unauthorized Hacks
+### Unauthorized Hacks
 
 Also in early Alpha, with players of course still calling for more ways to interact with the environment, I decided that machine hacking could provide more variety there while remaining within the confines of Cogmind’s general design principles. Sure there were already a lot of regular commands/targets for players to hack, but what about all the possibilities that become available if we start allowing Cogmind to use interactive machines in ways that weren’t intended by their creators? :)
-cogmind_trojan_detonate_effect
+
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2015/10/cogmind_trojan_detonate_effect.gif)
 
 Nuclear Reactors previously infected with a Trojan that detonates them if an enemy passes by.
 
 The system was first described in this post, covering the beginnings of both Trojans and brute force hacks that add strategic and/or tactical elements, depending on the hack. It’s great because with such a system already in place, there’s plenty of room to expand it, so I’ve been doing that bit by bit over the years with new hacks, and will continue to do so. (As of now there are 22 different unauthorized hacks, double the number introduced with Alpha 4.)
-\\ZION
+### \\ZION
 
 Beyond early Alpha there was a long lull in non-design-doc systems being added to the game, mainly because as mentioned earlier it becomes harder to insert them as the world grows (plus there was still a lot of meat to get on to anyway!). But as development reached into the end-game, enough time had passed to get a feel for the strategic value of mid-game areas, some of which were still clearly lacking. I want every area of the world to have its own reasonably useful purpose that not only fits into the lore, but also makes it a worthwhile visit for at least some play styles.
 
 So during a second pass over some of those areas, a new form of (sort of) hacking was born. It’s rather spoilery so I won’t go into the details here, but it significantly impacts how a run plays out once Cogmind gains this ability. The idea was to give anyone, not just those with a good hackware setup, access to limited capabilities along the same lines that hackers have. This feature spans a wide range of benefits including information warfare, build assistance, combat support, and more, essentially tying it into the mechanics on multiple levels. With its minor drawbacks I’ll admit it’s somewhat OP in its current state, but I plan to address that later. For now it’s a nice crutch for those who want to take advantage of it :D
-Derelict Logs
+### Derelict Logs
 
 Data logs found lying around in various outlying cave areas were added for Alpha 7, which was the first release to finally include caves at all. Caves were planned from the beginning, but like many map designs bringing them to life and giving them strategic value required adding new mechanics and unique content. I didn’t always know what form that would take beforehand, but with caves it made a lot of sense to have them contain data collected by Derelicts, the area’s primary inhabitants, many of whom are also interested in keeping tabs on activity in the main complex.
 
 These logs are essentially free information that improves the player’s chances of survival at a later point in the game, providing an extra benefit for going into the caves, which are otherwise somewhat dangerous and not always worth a trip (especially for those players who turn back before reaching the best rewards at the end).
-cogmind_derelict_log_info
+
+![](http://www.gridsagegames.com/blog/gsg-content/uploads/2017/07/cogmind_derelict_log_info.png)
 
 Derelict Log item.
 
